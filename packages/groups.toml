@@ -1,0 +1,5 @@
+base = ['git','stow','curl','fastfetch','btop','ripgrep','fd-find','bat','tree','plocate','unzip','xdg-utils']
+cli = ['zsh','fzf','zoxide','eza','tmux','helix','yazi','ffmpegthumbnailer','poppler-utils','ImageMagick','7zip']
+desktop = ['hyprland','noctalia','foot','xdg-desktop-portal-hyprland','xdg-desktop-portal-gtk','xorg-x11-server-Xwayland','grim','slurp','wl-clipboard','pipewire','pipewire-pulseaudio','wireplumber','google-noto-sans-cjk-fonts','google-noto-color-emoji-fonts']
+rime = ['fcitx5','fcitx5-rime','fcitx5-configtool','fcitx5-gtk','fcitx5-qt']
+dev = ['gcc','gcc-c++','make','cmake','python3-pip']
